@@ -7,14 +7,14 @@ double waterbill(int unit, double rate = 0.50) {
 
 int main() {
     
-    int units;
+    int unit;
     double rate;
 
     cout << "Unit(s) used: ";
-    cin >> units;
-    cout << "Normal bill: $" << waterbill(units) << endl;
+    cin >> unit;
+    cout << "Normal bill: $" << waterbill(unit) << endl;
     cout << "Discounted rate: ";
     cin >> rate;
-    cout << "Discounted bill: $" << waterbill(units, rate) << endl;
+    cout << "Discounted bill: $" << waterbill(unit, rate) << endl;
     return 0;
 }
