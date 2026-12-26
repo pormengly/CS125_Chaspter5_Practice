@@ -2,7 +2,7 @@
 using namespace std;
 
 double waterbill(int unit, double rate = 0.50) {
-    return unit * rate;
+    return unit*rate;
 }
 
 int main() {
