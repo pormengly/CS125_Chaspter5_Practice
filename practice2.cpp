@@ -1,20 +1,23 @@
 #include <iostream>
+#include <iomanip>
+#include <string>
 using namespace std;
 
-double waterbill(int unit, double rate = 0.50) {
+double waterBill(int unit, double rate=0.5) {
     return unit*rate;
 }
 
 int main() {
-    
     int unit;
     double rate;
+    cout << fixed << setprecision(2);
 
-    cout << "Unit(s) used: ";
+    cout << "Units used: ";
     cin >> unit;
-    cout << "Normal bill: $" << waterbill(unit) << endl;
-    cout << "Discounted rate: ";
+    cout << "Standard bill: $" << waterBill(unit) << endl;
+
+    cout << "Special rate: ";
     cin >> rate;
-    cout << "Discounted bill: $" << waterbill(unit, rate) << endl;
+    cout << "Special bill: $" << waterBill(unit, rate) << endl;
     return 0;
 }
