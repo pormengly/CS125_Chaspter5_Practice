@@ -1,8 +1,12 @@
 #include <iostream>
+#include <iomanip>
+#include <string>
 using namespace std;
 
 void line(char symbol, int time) {
-    for (int i = 0; i < time; i++) cout << symbol;
+    for (int i = 0; i < time; i++) {
+        cout << symbol;
+    }
     cout << endl;
 }
 
@@ -17,6 +21,6 @@ int main() {
     cout << "Enter title: ";
     getline(cin, title);
     banner(title);
-    banner("Welcome");
+
     return 0;
 }
