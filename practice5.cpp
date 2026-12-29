@@ -1,4 +1,6 @@
 #include <iostream>
+#include <iomanip>
+#include <string>
 using namespace std;
  
 void transfer(double& from, double& to, const double& amount) {
@@ -14,6 +16,8 @@ int main() {
     double a = 500;
     double b = 200;
     double amount = 0;
+
+    cout << fixed << setprecision(2);
 
     cout <<"Account A: $" << a<<endl;
     cout <<"Account B: $"<<b<<endl;
