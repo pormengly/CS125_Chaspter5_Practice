@@ -1,4 +1,6 @@
 #include <iostream>
+#include <iomanip>
+#include <string>
 using namespace std;
 
 double deliveryfee(double km) {
@@ -14,6 +16,8 @@ double deliveryfee(double km, bool rainy) {
 int main() {
     double km;
     int answer;
+
+     cout << fixed << setprecision(2);
     
     cout << "Distance (km): ";
     cin >> km;
