@@ -12,7 +12,7 @@ int main() {
     double rate;
     cout << fixed << setprecision(2);
 
-    cout << "Units used: ";
+    cout << "Unit(s) used: ";
     cin >> unit;
     cout << "Standard bill: $" << waterBill(unit) << endl;
 
