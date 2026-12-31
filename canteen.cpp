@@ -4,8 +4,7 @@
 using namespace std;
 
 void showMenu() {
-    cout << endl;
-    cout << "1. Fried rice $2.50" << endl;
+    cout << endl << "1. Fried rice $2.50" << endl;
     cout << "2. Noodle soup $2.00" << endl;
     cout << "3. Iced coffee $1.50" << endl;
     cout << "4. Water $0.50" << endl;
